@@ -1333,14 +1333,14 @@
       <div class="image-grid" id="answers-1">
         <button class="image-option" type="button" onclick="submitTask(this, 1, 0)" aria-label="Option A, normal rabbit">
           <span class="visual">
-            <img src="images/rabbit1.png" alt="Normal rabbit" loading="lazy" decoding="async">
+            <img src="images/rabbit1.png" alt="Normal rabbit" loading="eager" fetchpriority="high" decoding="async">
           </span>
           <span class="option-footer"><span>Image A</span><span class="option-letter">A</span></span>
         </button>
 
         <button class="image-option" type="button" onclick="submitTask(this, 1, 1)" aria-label="Option B, AI-generated rabbit">
           <span class="visual">
-            <img src="images/rabbit.png" alt="AI-generated rabbit" loading="lazy" decoding="async">
+            <img src="images/rabbit.png" alt="AI-generated rabbit" loading="eager" fetchpriority="high" decoding="async">
           </span>
           <span class="option-footer"><span>Image B</span><span class="option-letter">B</span></span>
         </button>
